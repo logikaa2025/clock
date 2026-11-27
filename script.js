@@ -65,7 +65,7 @@ function orderCart() {
         return;
     }
 
-    alert("Дякуємо за замовлення! Це демонстраційне замовлення.");
+    alert("Дякуємо за замовлення!");
 
     cart = [];
     updateCart();
