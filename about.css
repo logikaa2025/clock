@@ -1,0 +1,193 @@
+
+body {
+    margin: 0;
+    background-color: #1c102b;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    background-color: #2b1740;
+    padding: 15px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+.header h1 {
+    color: #e2c7ff;
+    font-size: 30px;
+    margin: 0;
+}
+
+.menu {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+}
+
+.menu a:hover,
+.menu a.active {
+    background-color: #7543a0;
+}
+
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background: linear-gradient(135deg, #2b1740, #563078);
+}
+
+.hero h2 {
+    color: #e2c7ff;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #e5d9ef;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.main-button {
+    display: inline-block;
+    background-color: #8b52bd;
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    background-color: #aa78d6;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.about-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 70px 10%;
+    flex-wrap: wrap;
+}
+
+.about-text {
+    flex: 1;
+    min-width: 280px;
+}
+
+.about-text h2,
+.advantages h2,
+.mission h2,
+.contacts h2 {
+    color: #d9b5ff;
+    margin-bottom: 25px;
+}
+
+.about-text p {
+    color: #d5c8e2;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.about-image img {
+    width: 250px;
+    height: 250px;
+    object-fit: contain;
+    border-radius: 20px;
+}
+
+.advantages {
+    text-align: center;
+    padding: 60px 8%;
+    background-color: #2b1740;
+}
+
+.advantages-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.advantage-card {
+    background-color: #39204f;
+    border: 1px solid #7543a0;
+    border-radius: 15px;
+    padding: 30px 20px;
+    width: 280px;
+    transition: 0.3s;
+}
+
+.advantage-card:hover {
+    transform: translateY(-8px);
+    background-color: #482761;
+}
+
+.icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.advantage-card h3 {
+    color: #e2c7ff;
+    margin-bottom: 15px;
+}
+
+.advantage-card p {
+    color: #d5c8e2;
+    line-height: 1.6;
+}
+
+.mission {
+    text-align: center;
+    padding: 65px 15%;
+}
+
+.mission p {
+    color: #d5c8e2;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.contacts {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #2b1740;
+}
+
+.contacts p {
+    color: #d5c8e2;
+    margin: 15px;
+}
+
+.contacts .main-button {
+    margin-top: 15px;
+}
+
+.footer {
+    background-color: #170d24;
+    text-align: center;
+    padding: 25px;
+    color: #d5c8e2;
+}
+

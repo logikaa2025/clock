@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TimeZone — магазин годинників</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <img class="logo" src="foto/logo.webp" alt="TimeZone">
+    <h1>TimeZone</h1>
+
+    <nav class="menu">
+        <a href="#">Головна</a>
+        <a href="#catalog">Каталог</a>
+        <a href="about.html">Про нас</a>
+    </nav>
+</header>
+
+<button class="cart" onclick="openCart()">
+    🛒 Кошик: <span id="cart-count">0</span>
+</button>
+
+<div id="cart-window" class="cart-window">
+    <div class="cart-content">
+
+        <button class="close-cart" onclick="closeCart()">✕</button>
+
+        <h2>Ваш кошик</h2>
+
+        <div id="cart-items"></div>
+
+        <div class="cart-bottom">
+            <h4>Разом: <span id="cart-total">0</span> грн</h4>
+
+            <button class="buy-button" onclick="orderCart()">
+                Замовити
+            </button>
+        </div>
+
+    </div>
+</div>
+
+<section class="intro" id="about">
+    <h2>Ласкаво просимо до TimeZone!</h2>
+
+    <p>
+        Магазин, де час має свій стиль!
+        У нас ви знайдете великий вибір наручних годинників
+        для чоловіків, жінок і дітей. Сучасні, класичні
+        та спортивні моделі допоможуть підкреслити
+        вашу індивідуальність.
+    </p>
+</section>
+
+<h2 class="catalog-title" id="catalog">Наші годинники</h2>
+
+<div id="carouselExample" class="carousel slide">
+
+    <div class="carousel-inner">
+
+        <div class="carousel-item active">
+            <img src="https://fs3.vector-d.ua/photo/goods/popup/344/533123/perrelet-turbine-a4064-aa-533123-1.webp"
+                 alt="Годинник Perrelet">
+
+            <h3>Годинник люкс</h3>
+            <p class="price">90 000 грн</p>
+
+            <button class="buy-button"
+                onclick="addToCart('Годинник люкс', 90000)">
+                Додати в кошик
+            </button>
+        </div>
+
+        <div class="carousel-item">
+            <img src="shopping (1).webp" alt="Годинник">
+
+            <h3>Годинник преміум</h3>
+            <p class="price">500 000 грн</p>
+
+            <button class="buy-button"
+                onclick="addToCart('Годинник преміум', 500000)">
+                Додати в кошик
+            </button>
+        </div>
+
+        <div class="carousel-item">
+            <img src="https://fs0.vector-d.ua/photo/goods/popup/344/533250/perrelet-turbine-a3038-1-533250-1.webp"
+                 alt="Годинник Perrelet">
+
+            <h3>Годинник еліт</h3>
+            <p class="price">800 000 грн</p>
+
+            <button class="buy-button"
+                onclick="addToCart('Годинник еліт', 800000)">
+                Додати в кошик
+            </button>
+        </div>
+
+    </div>
+
+    <button class="carousel-control-prev" type="button"
+        data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button"
+        data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+
+</div>
+
+<footer class="footer">
+    <p>© 2026 TimeZone. Усі права захищені.</p>
+    <p>Магазин стильних годинників</p>
+</footer>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
